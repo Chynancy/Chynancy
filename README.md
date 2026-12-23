@@ -11,4 +11,4 @@ I keep operational data clean, processes documented and reporting honest — rec
 ## Looking for
 Revenue Operations / Business Operations internship or trainee roles — hybrid Tampere or Helsinki, or remote. Available January 2027.
 
-[LinkedIn](https://www.linkedin.com/in/chidimma-nancy)
+[LinkedIn](https://www.linkedin.com/in/chidimma-ibe)
